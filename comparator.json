@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Kourovka.«21.82».characteristic_ker_orderOf_eq",
+    "Kourovka.«21.82».not_characteristic_of_gen_mem_ker",
+    "Kourovka.«21.82».not_characteristic_of_redundant_gen",
+    "Kourovka.«21.82».kourovka_21_82.variants.involution_gen",
+    "Kourovka.«21.82».kourovka_21_82.variants.abelian",
+    "Kourovka.«21.82».kourovka_21_82.variants.two_pow_gt_card",
+    "Kourovka.«21.82».kourovka_21_82.variants.alternating_fin_five"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

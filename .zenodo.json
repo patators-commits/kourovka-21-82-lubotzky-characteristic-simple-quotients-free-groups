@@ -1,0 +1,31 @@
+{
+  "title": "Lubotzky's Conjecture on Characteristic Simple Quotients of Free Groups F_n (Kourovka Notebook Problem 21.82, 2026): Nielsen Transvection Engine, Abelian & Exponential-Rank Resolutions, and All-Rank A_5 Closure",
+  "upload_type": "software",
+  "description": "<p>Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide) for Problem 21.82 of the Kourovka Notebook (Alexander Lubotzky, 2026; FormalConjectures/Kourovka/21_82.lean): proves automorphism order invariance, the Nielsen transvection redundancy theorem, universal involution-generator obstruction, and unconditional resolutions for all finite abelian simple groups (n >= 2), all finite simple groups with |Gamma| < 2^n, and the alternating simple group A_5 across ALL ranks n >= 3.</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.GR"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601138",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/kourovka-21-82-lubotzky-characteristic-simple-quotients-free-groups",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
