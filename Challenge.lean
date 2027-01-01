@@ -15,7 +15,7 @@ public import Mathlib.Tactic.Ring
 
 @[expose] public section
 
-namespace Kourovka.«21.82»
+namespace Kourovka.P21_82
 
 /-- **Automorphism Order-Invariance Law for Characteristic Free-Group Kernels:**
 if `f : FreeGroup (Fin n) →* Γ` has characteristic kernel (`f.ker.Characteristic`), then for every
@@ -89,4 +89,4 @@ theorem kourovka_21_82.variants.alternating_fin_five
     ¬ f.ker.Characteristic := by
   sorry
 
-end Kourovka.«21.82»
+end Kourovka.P21_82

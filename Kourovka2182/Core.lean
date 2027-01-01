@@ -15,7 +15,7 @@ public import Mathlib.Tactic.Ring
 
 @[expose] public section
 
-namespace Kourovka.«21.82»
+namespace Kourovka.P21_82
 
 theorem characteristic_ker_orderOf_eq
     {n : ℕ} {Γ : Type*} [Group Γ] (f : FreeGroup (Fin n) →* Γ)
@@ -491,4 +491,4 @@ theorem kourovka_21_82.variants.alternating_fin_five
   obtain ⟨hcard, x, y, hxy⟩ := alternating_five_certificate
   exact hxy (small_square_center hn f hf hc hcard x y)
 
-end Kourovka.«21.82»
+end Kourovka.P21_82
